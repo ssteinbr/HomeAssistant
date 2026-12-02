@@ -35,7 +35,9 @@ Saved copies of the Claude-built Lovelace dashboards (`ha-*.yaml`, `dashboards/`
 ## To do
 
 - **Remove the duplicate Tuya entry** (waiting on the user). Tuya is set up twice: "ssteinbr@gmail.com"
-  (`9bbe7d761ede0b40baa77d2472476b9c`) owns all 13 Tuya entities and the Christmas tree/village automation.
+  (`9bbe7d761ede0b40baa77d2472476b9c`) owns all 13 Tuya entities, including `switch.christmas_tree_socket`
+  ("Christmas Tree Socket", renamed from `christmas_village_socket` 2026-12-02), which the "Christmas Tree on
+  at 7am" automation turns on.
   "1-2673940560" (`01K6GF8SRRR1VH1BTR74JMQ2XT`) owns no entities, only empty copies of the 7 plugs (the
   extra "Tiffany Lamp" device among them). Tuya can't remove single devices, so the fix is deleting that whole entry.
   Before doing it, the user wants to reset the Tuya password to confirm which cloud account each entry uses.
