@@ -83,7 +83,7 @@
                   "name": "Basement Shelf Lamp"
                 },
                 {
-                  "entity": "switch.christmas_village_socket",
+                  "entity": "switch.christmas_tree_socket",
                   "name": "Christmas Village"
                 },
                 {
