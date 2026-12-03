@@ -1,0 +1,282 @@
+# Home Assistant dashboard: Apple TV  (url_path: apple-tv)
+# Live config exported 2026-12-03.
+# To re-apply: Settings > Dashboards > Apple TV > ⋮ > Raw configuration editor, paste this file.
+{
+  "title": "Apple TV",
+  "views": [
+    {
+      "type": "sections",
+      "title": "Apple TV",
+      "path": "apple-tv",
+      "icon": "mdi:apple",
+      "sections": [
+        {
+          "type": "grid",
+          "title": "Living Room",
+          "cards": [
+            {
+              "type": "media-control",
+              "entity": "media_player.living_room_2",
+              "name": "Living Room"
+            },
+            {
+              "type": "entities",
+              "title": "Launch App",
+              "entities": [
+                {
+                  "type": "buttons",
+                  "entities": [
+                    {
+                      "entity": "media_player.living_room_2",
+                      "name": "Netflix",
+                      "icon": "mdi:netflix",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "media_player.select_source",
+                        "target": {
+                          "entity_id": "media_player.living_room_2"
+                        },
+                        "data": {
+                          "source": "Netflix"
+                        }
+                      }
+                    },
+                    {
+                      "entity": "media_player.living_room_2",
+                      "name": "Plex",
+                      "icon": "mdi:plex",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "media_player.select_source",
+                        "target": {
+                          "entity_id": "media_player.living_room_2"
+                        },
+                        "data": {
+                          "source": "Plex"
+                        }
+                      }
+                    },
+                    {
+                      "entity": "media_player.living_room_2",
+                      "name": "Hulu",
+                      "icon": "mdi:television-play",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "media_player.select_source",
+                        "target": {
+                          "entity_id": "media_player.living_room_2"
+                        },
+                        "data": {
+                          "source": "Hulu"
+                        }
+                      }
+                    },
+                    {
+                      "entity": "media_player.living_room_2",
+                      "name": "YouTube TV",
+                      "icon": "mdi:youtube-tv",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "media_player.select_source",
+                        "target": {
+                          "entity_id": "media_player.living_room_2"
+                        },
+                        "data": {
+                          "source": "YouTube TV"
+                        }
+                      }
+                    },
+                    {
+                      "entity": "media_player.living_room_2",
+                      "name": "Disney+",
+                      "icon": "mdi:television-play",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "media_player.select_source",
+                        "target": {
+                          "entity_id": "media_player.living_room_2"
+                        },
+                        "data": {
+                          "source": "Disney+"
+                        }
+                      }
+                    },
+                    {
+                      "entity": "media_player.living_room_2",
+                      "name": "Prime",
+                      "icon": "mdi:amazon",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "media_player.select_source",
+                        "target": {
+                          "entity_id": "media_player.living_room_2"
+                        },
+                        "data": {
+                          "source": "Prime Video"
+                        }
+                      }
+                    },
+                    {
+                      "entity": "media_player.living_room_2",
+                      "name": "Peacock",
+                      "icon": "mdi:television-play",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "media_player.select_source",
+                        "target": {
+                          "entity_id": "media_player.living_room_2"
+                        },
+                        "data": {
+                          "source": "Peacock"
+                        }
+                      }
+                    },
+                    {
+                      "entity": "media_player.living_room_2",
+                      "name": "Max",
+                      "icon": "mdi:television-play",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "media_player.select_source",
+                        "target": {
+                          "entity_id": "media_player.living_room_2"
+                        },
+                        "data": {
+                          "source": "HBO Max"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tile",
+              "entity": "remote.living_room",
+              "name": "Living Room Remote",
+              "icon": "mdi:remote-tv"
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "title": "Bedroom",
+          "cards": [
+            {
+              "type": "media-control",
+              "entity": "media_player.bedroom",
+              "name": "Bedroom"
+            },
+            {
+              "type": "entities",
+              "title": "Launch App",
+              "entities": [
+                {
+                  "type": "buttons",
+                  "entities": [
+                    {
+                      "entity": "media_player.bedroom",
+                      "name": "Netflix",
+                      "icon": "mdi:netflix",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "media_player.select_source",
+                        "target": {
+                          "entity_id": "media_player.bedroom"
+                        },
+                        "data": {
+                          "source": "Netflix"
+                        }
+                      }
+                    },
+                    {
+                      "entity": "media_player.bedroom",
+                      "name": "Plex",
+                      "icon": "mdi:plex",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "media_player.select_source",
+                        "target": {
+                          "entity_id": "media_player.bedroom"
+                        },
+                        "data": {
+                          "source": "Plex"
+                        }
+                      }
+                    },
+                    {
+                      "entity": "media_player.bedroom",
+                      "name": "Hulu",
+                      "icon": "mdi:television-play",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "media_player.select_source",
+                        "target": {
+                          "entity_id": "media_player.bedroom"
+                        },
+                        "data": {
+                          "source": "Hulu"
+                        }
+                      }
+                    },
+                    {
+                      "entity": "media_player.bedroom",
+                      "name": "Disney+",
+                      "icon": "mdi:television-play",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "media_player.select_source",
+                        "target": {
+                          "entity_id": "media_player.bedroom"
+                        },
+                        "data": {
+                          "source": "Disney+"
+                        }
+                      }
+                    },
+                    {
+                      "entity": "media_player.bedroom",
+                      "name": "Prime",
+                      "icon": "mdi:amazon",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "media_player.select_source",
+                        "target": {
+                          "entity_id": "media_player.bedroom"
+                        },
+                        "data": {
+                          "source": "Prime Video"
+                        }
+                      }
+                    },
+                    {
+                      "entity": "media_player.bedroom",
+                      "name": "YouTube TV",
+                      "icon": "mdi:youtube-tv",
+                      "tap_action": {
+                        "action": "perform-action",
+                        "perform_action": "media_player.select_source",
+                        "target": {
+                          "entity_id": "media_player.bedroom"
+                        },
+                        "data": {
+                          "source": "YouTube TV"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tile",
+              "entity": "remote.bedroom",
+              "name": "Bedroom Remote",
+              "icon": "mdi:remote-tv"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

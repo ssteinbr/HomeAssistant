@@ -1,0 +1,217 @@
+# Config entries (integrations), exported 2026-12-03. Credentials are never included.
+- domain: analytics
+  title: Analytics
+  entry_id: 01KV7ABTDHSD84SBNF3M9V4RSD
+  state: loaded
+  source: system
+  disabled_by: null
+- domain: apple_tv
+  title: Bedroom
+  entry_id: 0bd107605e092632e67b76c9080bcec9
+  state: loaded
+  source: zeroconf
+  disabled_by: null
+- domain: apple_tv
+  title: Living Room
+  entry_id: f368054d61175fd9d5d9b4538592f8b4
+  state: loaded
+  source: zeroconf
+  disabled_by: null
+- domain: backup
+  title: Backup
+  entry_id: 01JYYYBQ161DF4N101GBVMABBB
+  state: loaded
+  source: system
+  disabled_by: null
+- domain: bluetooth
+  title: Raspberry Pi Trading Ltd bcm43438-bt (D8:3A:DD:70:02:33)
+  entry_id: 7b5236ffda5f91128f60e9a5c2de85e7
+  state: setup_retry
+  source: integration_discovery
+  disabled_by: null
+- domain: brother
+  title: HL-L2340D U63879L5N315142
+  entry_id: 01JATJ8MJS1G8WNAG2286N3X3D
+  state: loaded
+  source: zeroconf
+  disabled_by: null
+- domain: ecobee
+  title: ecobee
+  entry_id: 6a55d2a4f16d890a7b1334cc18d26e9d
+  state: loaded
+  source: homekit
+  disabled_by: null
+- domain: go2rtc
+  title: go2rtc
+  entry_id: 01JEA9JJQMJ69PHBQND7KFHXD0
+  state: loaded
+  source: system
+  disabled_by: null
+- domain: google_translate
+  title: Google Translate text-to-speech
+  entry_id: 43dc7286a06579ef219e48a99a0e71ed
+  state: loaded
+  source: onboarding
+  disabled_by: null
+- domain: hassio
+  title: Supervisor
+  entry_id: f4ba35eea8ec69f80f37cd3815d87760
+  state: loaded
+  source: system
+  disabled_by: null
+- domain: homekit
+  title: HASS Bridge:21064
+  entry_id: 83c6576abe36569ee0f8e161d299de8d
+  state: loaded
+  source: zeroconf
+  disabled_by: null
+- domain: hue
+  title: Hue Bridge ecb5fa0fccf2
+  entry_id: 98d4e1055bf019edc95501d082c2aabe
+  state: loaded
+  source: zeroconf
+  disabled_by: null
+- domain: ipp
+  title: Brother HL-L2340D series
+  entry_id: 01JATJ9BRYPGE79T7FNAFKVHRM
+  state: loaded
+  source: zeroconf
+  disabled_by: null
+- domain: marketplace
+  title: ''
+  entry_id: 1ad81cb15c19861ff8628cf18478ffa0
+  state: loaded
+  source: user
+  disabled_by: null
+- domain: mobile_app
+  title: 'Andrea iPhone '
+  entry_id: 01KSTPD8NTBSXZ7YG8AW0Q60Y3
+  state: loaded
+  source: registration
+  disabled_by: null
+- domain: mobile_app
+  title: Andrea’s iPad
+  entry_id: 01JRXFQSVQ5F6A3998J0YWVGWE
+  state: loaded
+  source: registration
+  disabled_by: null
+- domain: mobile_app
+  title: Andrea’s iPhone
+  entry_id: 01JQMVGPN1RSJ0T78NTAF12BTK
+  state: loaded
+  source: registration
+  disabled_by: null
+- domain: mobile_app
+  title: Colleen's iPhone
+  entry_id: 01JR9R29G11EZBJY8X5602X4BQ
+  state: loaded
+  source: registration
+  disabled_by: null
+- domain: mobile_app
+  title: HHGTHG
+  entry_id: 01JAV8X7P7564NGKQ215A7SVTH
+  state: loaded
+  source: registration
+  disabled_by: null
+- domain: mobile_app
+  title: MacBook Air
+  entry_id: 01KWB3J3EW66NRFCAMXMVX0534
+  state: loaded
+  source: registration
+  disabled_by: null
+- domain: mobile_app
+  title: iPhone
+  entry_id: 01KZZCHWNVHR86XZ6YVJ3FSJ6V
+  state: loaded
+  source: registration
+  disabled_by: null
+- domain: playstation_network
+  title: playstation_network
+  entry_id: 01KHWDAGVWJ3S9EX0R8RSQST0C
+  state: not_loaded
+  source: ignore
+  disabled_by: null
+- domain: radio_browser
+  title: Radio Browser
+  entry_id: 8fc94fb95de356d681454693b66501bb
+  state: loaded
+  source: onboarding
+  disabled_by: null
+- domain: raspberry_pi
+  title: Raspberry Pi
+  entry_id: 6aa73923a455eadc8ba08171da2c000a
+  state: loaded
+  source: system
+  disabled_by: null
+- domain: rpi_power
+  title: Raspberry Pi Power Supply Checker
+  entry_id: 7a3f9298e318931fcc2f34912b40bda0
+  state: loaded
+  source: onboarding
+  disabled_by: null
+- domain: shopping_list
+  title: Shopping list
+  entry_id: 3a0f56d61c175fa0de7c71d2a0b14ed9
+  state: loaded
+  source: onboarding
+  disabled_by: null
+- domain: sonos
+  title: Sonos
+  entry_id: e342fe94052d4d8e4771a44f2d3942df
+  state: loaded
+  source: zeroconf
+  disabled_by: null
+- domain: sun
+  title: Sun
+  entry_id: b9264b7ded8e8e5a9653e7958d28175f
+  state: loaded
+  source: import
+  disabled_by: null
+- domain: synology_dsm
+  title: steinology
+  entry_id: 01M4YJEPRQWB9TKZ18A2BY3NQP
+  state: loaded
+  source: ssdp
+  disabled_by: null
+- domain: systemmonitor
+  title: System Monitor
+  entry_id: 01M4Z3FQMSWR6EV5Z6803NRKP7
+  state: loaded
+  source: user
+  disabled_by: null
+- domain: thread
+  title: Thread
+  entry_id: 6485aace305b446060e12ec074f0aabc
+  state: loaded
+  source: zeroconf
+  disabled_by: null
+- domain: tplink
+  title: TP-LINK_Smart Plug_BEA9 KP400
+  entry_id: 01KAVYWPYEDQ20TYJ6QQVTK9CH
+  state: loaded
+  source: dhcp
+  disabled_by: null
+- domain: tplink
+  title: TP-LINK_Smart Plug_C1C5 KP400
+  entry_id: 01KAA2PN8CMTJEN00ERC9XNGYC
+  state: loaded
+  source: dhcp
+  disabled_by: null
+- domain: tuya
+  title: 1-2673940560
+  entry_id: 01K6GF8SRRR1VH1BTR74JMQ2XT
+  state: loaded
+  source: user
+  disabled_by: null
+- domain: tuya
+  title: (account email)
+  entry_id: 9bbe7d761ede0b40baa77d2472476b9c
+  state: loaded
+  source: dhcp
+  disabled_by: null
+- domain: upnp
+  title: C4000XG router
+  entry_id: dd25503a3fec50de27273c17e09f191a
+  state: setup_retry
+  source: ssdp
+  disabled_by: null

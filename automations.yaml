@@ -1,0 +1,155 @@
+# Automations (6), exported 2026-12-03.
+# "entity_id" and "state" (on/off) are added for reference; strip them before pasting into HA.
+- entity_id: automation.christmas_tree_on_at_7am
+  state: 'on'
+  id: christmas_tree_on_7am
+  alias: Christmas Tree on at 7am
+  description: Turns on the Christmas Tree Socket every day at 7:00 AM.
+  triggers:
+  - trigger: time
+    at: 07:00:00
+  conditions: []
+  actions:
+  - action: switch.turn_on
+    target:
+      entity_id: switch.christmas_tree_socket
+  mode: single
+- entity_id: automation.couch_lamp_on_when_i_arrive_home_after_dark
+  state: 'on'
+  id: couch_lamp_arrive_home_dark
+  alias: Couch lamp on when I arrive home
+  description: Turns on the couch lamp whenever the iPhone (device_tracker.iphone_15) arrives home, day or night. Uses the
+    phone directly because person.ssteinbr tracks every household device.
+  triggers:
+  - trigger: state
+    entity_id: device_tracker.iphone_15
+    from: not_home
+    to: home
+  conditions: []
+  actions:
+  - action: light.turn_on
+    target:
+      entity_id: light.couch_lamp
+  mode: single
+- entity_id: automation.front_christmas_lights_on
+  state: 'off'
+  id: '1764140106013'
+  alias: Front Christmas lights on
+  description: ''
+  triggers:
+  - trigger: time
+    at: '21:00:00'
+    weekday:
+    - sun
+    - mon
+    - tue
+    - wed
+    - thu
+    - fri
+    - sat
+  conditions: []
+  actions:
+  - action: switch.turn_on
+    metadata: {}
+    target:
+      entity_id: switch.tp_link_smart_plug_c1c5_tree_lights
+    data: {}
+  mode: single
+- entity_id: automation.front_yard_lights_off
+  state: 'off'
+  id: '1764140224238'
+  alias: 'Front yard lights off '
+  description: ''
+  triggers:
+  - trigger: time
+    at: 05:00:00
+    weekday:
+    - sun
+    - mon
+    - tue
+    - wed
+    - thu
+    - fri
+    - sat
+  conditions: []
+  actions:
+  - action: switch.turn_off
+    metadata: {}
+    target:
+      entity_id: switch.tp_link_smart_plug_c1c5_tree_lights
+    data: {}
+  mode: single
+- entity_id: automation.porch_light_sunset_on_sunrise_off
+  state: 'on'
+  id: porch_light_sunset_sunrise
+  alias: Front porch lights
+  description: Turns the porch light and the Front Yard Tree Lights and Christmas Lights on at sunset and off at sunrise.
+  triggers:
+  - trigger: sun
+    event: sunset
+    id: sunset
+  - trigger: sun
+    event: sunrise
+    id: sunrise
+  conditions: []
+  actions:
+  - choose:
+    - conditions:
+      - condition: trigger
+        id: sunset
+      sequence:
+      - action: light.turn_on
+        target:
+          entity_id: light.porch_light
+      - action: switch.turn_on
+        target:
+          entity_id:
+          - switch.tp_link_smart_plug_c1c5_tree_lights
+          - switch.tp_link_smart_plug_c1c5_plug_2
+    - conditions:
+      - condition: trigger
+        id: sunrise
+      sequence:
+      - action: light.turn_off
+        target:
+          entity_id: light.porch_light
+      - action: switch.turn_off
+        target:
+          entity_id:
+          - switch.tp_link_smart_plug_c1c5_tree_lights
+          - switch.tp_link_smart_plug_c1c5_plug_2
+  mode: single
+- entity_id: automation.synology_disk_health_alert
+  state: 'on'
+  id: synology_disk_health_alert
+  alias: Synology disk health alert
+  description: Push to the iPhone if a steinology drive leaves 'normal' status, exceeds max bad sectors, or drops below minimum
+    remaining life.
+  triggers:
+  - trigger: state
+    entity_id:
+    - sensor.steinology_drive_1_status
+    - sensor.steinology_drive_2_status
+    not_to:
+    - normal
+    - unavailable
+    - unknown
+  - trigger: state
+    entity_id:
+    - binary_sensor.steinology_drive_1_exceeded_max_bad_sectors
+    - binary_sensor.steinology_drive_1_below_min_remaining_life
+    - binary_sensor.steinology_drive_2_exceeded_max_bad_sectors
+    - binary_sensor.steinology_drive_2_below_min_remaining_life
+    to: 'on'
+  conditions: []
+  actions:
+  - action: notify.mobile_app_iphone
+    data:
+      title: Synology disk problem
+      message: '{% set n = trigger.to_state.name | replace(''steinology '','''') %}{% if trigger.entity_id.startswith(''binary_sensor'')
+        %}{{ n }}: yes{% else %}{{ n }} is now ''{{ trigger.to_state.state }}''{% endif %}. Check Storage Manager on steinology.'
+      data:
+        push:
+          interruption-level: time-sensitive
+  mode: queued
+  max: 10
