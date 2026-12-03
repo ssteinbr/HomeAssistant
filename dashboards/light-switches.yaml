@@ -1,0 +1,97 @@
+# Home Assistant dashboard: Light Switches  (url_path: light-switches)
+# Live config exported 2026-12-03.
+# To re-apply: Settings > Dashboards > Light Switches > ⋮ > Raw configuration editor, paste this file.
+{
+  "title": "Home",
+  "views": [
+    {
+      "path": "default_view",
+      "title": "Home",
+      "cards": [
+        {
+          "square": false,
+          "type": "grid",
+          "columns": 1,
+          "cards": [
+            {
+              "type": "entities",
+              "entities": [
+                {
+                  "entity": "light.couch_lamp"
+                },
+                {
+                  "entity": "light.end_table_lamp"
+                },
+                {
+                  "entity": "light.reading_lamp",
+                  "name": "TV Lamp"
+                },
+                {
+                  "entity": "switch.christmas_tree_socket",
+                  "icon": "mdi:pine-tree",
+                  "name": "Christmas Tree"
+                }
+              ],
+              "title": "Living Room"
+            }
+          ]
+        },
+        {
+          "type": "entities",
+          "entities": [
+            {
+              "entity": "switch.dresser_lamp_socket_1"
+            },
+            {
+              "entity": "switch.christmas_tree_lights_socket_1",
+              "name": {
+                "type": "device"
+              }
+            }
+          ],
+          "title": "Bedroom",
+          "state_color": true
+        },
+        {
+          "type": "entities",
+          "title": "Andrea HQ",
+          "entities": [
+            {
+              "entity": "light.andrea_hq_tall_lamp",
+              "name": "Andrea Tall Lamp"
+            }
+          ]
+        },
+        {
+          "type": "entities",
+          "entities": [
+            {
+              "entity": "switch.back_yard_plug_back_yard_lights",
+              "icon": "mdi:alarm-light-outline"
+            }
+          ],
+          "title": "Back Yard"
+        },
+        {
+          "type": "entities",
+          "entities": [
+            {
+              "entity": "light.porch_light",
+              "name": "Light"
+            },
+            {
+              "entity": "switch.tp_link_smart_plug_c1c5_tree_lights",
+              "name": "Tree Lights"
+            },
+            {
+              "entity": "switch.tp_link_smart_plug_c1c5_plug_2",
+              "name": "Christmas Lights"
+            }
+          ],
+          "title": "Front Porch"
+        }
+      ],
+      "badges": []
+    }
+  ]
+}

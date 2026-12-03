@@ -1,0 +1,38 @@
+# Lovelace dashboards, exported 2026-12-03.
+# The built-in default Overview returns the same config as `lovelace`, so it is not saved separately.
+- url_path: dashboard-sonos
+  title: Sonos
+  mode: storage
+  icon: mdi:music
+  show_in_sidebar: true
+  require_admin: false
+- url_path: light-switches
+  title: Light Switches
+  mode: storage
+  icon: mdi:alarm-light-outline
+  show_in_sidebar: true
+  require_admin: false
+- url_path: map
+  title: Map
+  mode: storage
+  icon: mdi:map
+  show_in_sidebar: true
+  require_admin: false
+- url_path: lovelace
+  title: Overview
+  mode: storage
+  icon: mdi:view-dashboard
+  show_in_sidebar: true
+  require_admin: false
+- url_path: apple-tv
+  title: Apple TV
+  mode: storage
+  icon: mdi:apple
+  show_in_sidebar: true
+  require_admin: false
+- url_path: ha-all
+  title: All
+  mode: storage
+  icon: mdi:view-list
+  show_in_sidebar: true
+  require_admin: false

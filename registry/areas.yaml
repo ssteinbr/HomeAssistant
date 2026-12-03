@@ -1,0 +1,77 @@
+# Floors, areas and labels, exported 2026-12-03.
+floors:
+- floor_id: upstairs
+  name: Upstairs
+  level: 2
+areas:
+- area_id: back_yard
+  name: Back Yard
+  floor: null
+  aliases: null
+  labels: null
+- area_id: basement
+  name: Basement
+  floor: null
+  aliases: null
+  labels: null
+- area_id: bedroom
+  name: Bedroom
+  floor: Upstairs
+  aliases: null
+  labels: null
+- area_id: dining_room
+  name: Dining Room
+  floor: null
+  aliases: null
+  labels: null
+- area_id: front_yard
+  name: Front Yard
+  floor: null
+  aliases: null
+  labels: null
+- area_id: hobby_room
+  name: Hobby Room
+  floor: null
+  aliases: null
+  labels: null
+- area_id: kitchen
+  name: Kitchen
+  floor: null
+  aliases: null
+  labels: null
+- area_id: living_room
+  name: Living Room
+  floor: null
+  aliases: null
+  labels: null
+- area_id: office
+  name: Office
+  floor: null
+  aliases: null
+  labels: null
+- area_id: porch
+  name: Porch
+  floor: null
+  aliases: null
+  labels: null
+- area_id: scott_s_office
+  name: Scott's Office
+  floor: null
+  aliases: null
+  labels: null
+- area_id: unnamed_room
+  name: Unnamed Room
+  floor: null
+  aliases: null
+  labels: null
+- area_id: andrea_hq
+  name: Andrea HQ
+  floor: Upstairs
+  aliases: null
+  labels: null
+- area_id: other
+  name: Other
+  floor: null
+  aliases: null
+  labels: null
+labels: []

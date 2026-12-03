@@ -1,0 +1,6 @@
+# UI helpers, zones and persons, exported 2026-12-03. Zone coordinates, person user IDs and tracker lists omitted.
+person:
+  storage:
+  - id: ssteinbr
+    name: ssteinbr
+  config: []

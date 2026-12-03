@@ -1,7 +1,10 @@
 # Home Assistant (config notes + dashboards)
 
-Saved copies of the Claude-built Lovelace dashboards (`ha-*.yaml`, `dashboards/`) for the user's Home Assistant
-(HA OS on a Raspberry Pi 4, 192.168.0.227, Tailscale `homeassistant.tail8d3740.ts.net`). Owner: ssteinbr (private repo).
+Snapshot of the user's live Home Assistant setup (HA OS on a Raspberry Pi 4, 192.168.0.227, Tailscale
+`homeassistant.tail8d3740.ts.net`): all dashboards, automations, scripts, helpers, areas, integrations and core config
+(device/entity registries and personal details are deliberately not saved).
+`main` mirrors the live setup as of the last `tools/export_live.py` run (first run 2026-12-03); the pre-sync repo is on
+branch `archive/pre-live-sync-2026-12-03`. Owner: ssteinbr (private repo).
 
 ## Access
 
@@ -13,11 +16,13 @@ Saved copies of the Claude-built Lovelace dashboards (`ha-*.yaml`, `dashboards/`
 
 ## Rules
 
-- **Only the `ha-*` dashboards may be rewritten** (ha-overview, ha-lights, ha-sonos, ha-all). The user's own dashboards
+- **Only the `ha-*` dashboards may be rewritten** (only ha-all exists as of 2026-12-03; ha-overview, ha-lights and
+  ha-sonos are no longer in HA). The user's own dashboards
   (light-switches, dashboard-sonos, apple-tv, map, lovelace, default Overview) are off-limits unless the user asks for
   a specific change to one (then make only that change, backing up the config first). Dry-run first.
   hass-mcp can't create dashboards; new ones are made in the HA UI first.
-- After changing an `ha-*` dashboard, save the live config into `dashboards/<url_path>.yaml` (keep the comment header).
+- After changing anything in HA, re-run `tools/export_live.py` (or save the changed piece, e.g. a dashboard into
+  `dashboards/<url_path>.yaml`, keeping the comment header) so `main` keeps matching the live setup.
 - Entity IDs are stale after renames — trust `friendly_name`. Two ecobees: `climate.my_ecobee_2` = **house** (ecobee3),
   `climate.my_ecobee` = **rental** (ecobee4) — not duplicates. `light.reading_lamp` = **TV Lamp** (Living room).
 - Hue: the bridge is at 192.168.0.229 and its local API key is not stored. Auto mode blocks Claude from searching for it,

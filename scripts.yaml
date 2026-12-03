@@ -1,0 +1,35 @@
+# Scripts (2), exported 2026-12-03.
+bedroom_lights_toggle:
+  alias: Bedroom Lights Toggle
+  icon: mdi:bed
+  description: 'Tiffany Lamp or Dresser Lamp on: turn both off; else turn both on. For the iOS Control Center control.'
+  mode: single
+  sequence:
+  - if:
+    - condition: state
+      entity_id:
+      - switch.christmas_tree_lights_socket_1
+      - switch.dresser_lamp_socket_1
+      match: any
+      state: 'on'
+    then:
+    - action: switch.turn_off
+      target:
+        entity_id:
+        - switch.christmas_tree_lights_socket_1
+        - switch.dresser_lamp_socket_1
+    else:
+    - action: switch.turn_on
+      target:
+        entity_id:
+        - switch.christmas_tree_lights_socket_1
+        - switch.dresser_lamp_socket_1
+living_room_lights_toggle:
+  alias: Living Room Lights Toggle
+  icon: mdi:sofa
+  description: 'Any Living Room light on: turn all off; else turn all on. For the iOS Control Center control.'
+  mode: single
+  sequence:
+  - action: light.toggle
+    target:
+      entity_id: light.living_room
