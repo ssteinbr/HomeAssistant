@@ -87,16 +87,12 @@
                   "name": "Christmas Village"
                 },
                 {
-                  "entity": "switch.back_porch_lights",
-                  "name": "Christmas Lights (front)"
-                },
-                {
                   "entity": "switch.tp_link_smart_plug_c1c5_tree_lights",
                   "name": "Tree Lights"
                 },
                 {
                   "entity": "switch.tp_link_smart_plug_c1c5_plug_2",
-                  "name": "Bronze Lamp"
+                  "name": "Christmas Lights"
                 },
                 {
                   "entity": "switch.tp_link_smart_plug_c1c5",

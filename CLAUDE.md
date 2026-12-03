@@ -31,6 +31,9 @@ Saved copies of the Claude-built Lovelace dashboards (`ha-*.yaml`, `dashboards/`
   pushing straight to `main`, so push a branch, open a PR with `gh`, and merge it.
 - Tiffany Lamp = `switch.christmas_tree_lights_socket_1` (confirmed by a physical test 2026-10-27);
   `light.tiffany_lamp_socket_1` doesn't exist. The "Andrea's office" area was merged into Andrea HQ on 2026-10-27.
+- Front Yard Christmas Lights = `switch.tp_link_smart_plug_c1c5_plug_2` (KP400 outlet 2, formerly "Bronze Lamp",
+  renamed 2026-12-03). The old Tuya "Christmas Lights" plug (`switch.back_porch_lights`) was disabled in HA that day
+  and removed from the Front Porch card (light-switches) and ha-all.
 
 ## To do
 
